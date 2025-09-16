@@ -70,7 +70,7 @@ syntect = ["dep:syntect"]
 
 
 [dependencies]
-egui = { workspace = true, default-features = false }
+egui = { version = "0.32", default-features = false, git = "https://github.com/pindash-io/egui.git", branch = "accesskit" }
 
 ahash.workspace = true
 enum-map = "2"
